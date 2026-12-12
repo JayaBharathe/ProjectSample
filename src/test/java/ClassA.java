@@ -5,4 +5,10 @@ public class ClassA {
 	{
 		System.out.println("Method A");
 	}
+	
+	public void method2()
+	{
+		System.out.println("Method B");
+	}
+	
 }
